@@ -1,0 +1,15 @@
+final int n = 10;
+func fib (int n) {
+        int a = 0, b = 1, c = 0, i = 2;
+        while i <= n {
+                i = i + 1;
+                c = a + b;
+                a = b;
+                b = c;
+        }
+	return (b);
+}
+
+static void main() {
+	print(fib(n));
+}
